@@ -1,0 +1,11 @@
+{
+	"studioExtensionApiVersion": 1,
+	"id": "pressship-plugin-development",
+	"name": "Pressship Plugin Development",
+	"description": "Build, test, version, and prepare WordPress.org plugin publishing workflows from Studio.",
+	"version": "0.1.0",
+	"kind": "user",
+	"publisher": "Pressship",
+	"main": "main.ts",
+	"renderer": "renderer.tsx"
+}
